@@ -111,7 +111,8 @@ const Projects = () => {
             <FaGithub className="group-hover/btn:rotate-12 transition-transform" />
             Code
           </a>
-          <a
+          {project.demo ? 
+                    <a
             href={project.demo}
             target="_blank"
             rel="noopener noreferrer"
@@ -119,7 +120,8 @@ const Projects = () => {
           >
             <FaExternalLinkAlt className="group-hover/btn:translate-x-1 group-hover/btn:-translate-y-1 transition-transform" />
             Live Demo
-          </a>
+          </a> : null}
+
         </div>
       </div>
     </motion.div>
