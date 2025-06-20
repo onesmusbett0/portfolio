@@ -3,6 +3,8 @@ const studentsAdminImages = Object.values(import.meta.glob('../assets/images/stu
 const cineverseImages = Object.values(import.meta.glob('../assets/images/cineverse/*.{png,jpg,jpeg,svg}', { eager: true, query: '?url', import: 'default' }));
 const newsAppImages = Object.values(import.meta.glob('../assets/images/newsApp/*.{png,jpg,jpeg,svg}', { eager: true, query: '?url', import: 'default' }));
 const mkulimaExpoImages = Object.values(import.meta.glob('../assets/images/mkulimaExpo/*.{png,jpg,jpeg,svg}', { eager: true, query: '?url', import: 'default' }));
+const customNPX = Object.values(import.meta.glob('../assets/images/customNPX/*.{png,jpg,jpeg,svg}', { eager: true, query: '?url', import: 'default' }));
+
 export const featuredProjects = [
     {
       id: 1,
@@ -39,6 +41,15 @@ export const featuredProjects = [
         technologies: ["React", "Node.js", "Express", "Supabase", "Tailwind CSS"],
         github: "https://github.com/onesmuskipchumba0/mkulima-expo",
         demo: "https://mkulima-expo.vercel.app",
+      },
+      {
+        id:5,
+        name: "Custom NPX",
+        description: "This is a faster way to create npx, vite and next.js projects offline. It has various options for project generation and git and VS code functionalities. ",
+        images: customNPX,
+        technologies: ["Next.js", "Node.js", "Express","Tailwind CSS"],
+        github: "https://github.com/onesmuskipchumba0/custom-npx",
+
       }
     // ... other featured projects
   ];
