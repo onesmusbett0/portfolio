@@ -22,7 +22,7 @@ export const featuredProjects = [
         images: cineverseImages,
         technologies: ["React", "Node.js", "MongoDB", "Express", "Tailwind CSS"],
         github: "https://github.com/onesmuskipchumba0/Cineverse",
-        demo: "https://cineverse-streaming.vercel.app",
+        demo: "https://cineverse-amber.vercel.app/",
       },
       {
         id: 3,
